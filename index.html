@@ -350,15 +350,18 @@ function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle(
   </div>
 </div>
 
-window.addEventListener("load", function() {
-  setTimeout(function() {
-    document.getElementById("tgPopup").style.display = "flex";
-  }, 1200);
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const popup = document.getElementById("tgPopup");
+
+  console.log("Telegram popup:", popup);
+
+  if (popup) {
+    popup.style.display = "flex";
+  }
 });
 
 function closeTgPopup() {
   document.getElementById("tgPopup").style.display = "none";
 }
- 
-</body>
-</html>
+</script>
