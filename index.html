@@ -355,6 +355,75 @@ function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle(
   font-size: 13px;
   cursor: pointer;
 }
+ 
+.batch-request-section {
+  padding: 35px 15px;
+  max-width: 650px;
+  margin: 30px auto;
+}
+
+.batch-request-card {
+  background: linear-gradient(145deg, #171b2e, #252b45);
+  border: 1px solid #414967;
+  border-radius: 20px;
+  padding: 25px 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.batch-request-card h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.batch-request-card p {
+  color: #b9c3dc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+#batchRequestForm {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+#batchRequestForm input,
+#batchRequestForm select,
+#batchRequestForm textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 11px;
+  border: 1px solid #424c6d;
+  background: #11172a;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+#batchRequestForm textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#batchRequestForm button {
+  padding: 14px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(90deg, #6c63ff, #a34dff);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#requestStatus {
+  margin-top: 15px;
+  font-weight: 600;
+ }
+   
 </style>
 
 <div id="tgPopup">
