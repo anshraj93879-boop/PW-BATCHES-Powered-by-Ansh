@@ -129,6 +129,41 @@ footer p{color:#829087;font-size:11px;line-height:1.9}footer strong{color:var(--
    <div class="features"><span class="feature">📕 Textbooks</span><span class="feature">📚 Syllabus</span><span class="feature">📝 Resources</span></div><button class="app-open">Explore Platform →</button>
   </div>
  </section>
+
+<!-- BATCH REQUEST SECTION -->
+<section class="batch-request-section">
+  <div class="batch-request-card">
+    <h2>📩 Request a Batch</h2>
+    <p>Can't find your desired batch? Send us a request!</p>
+
+    <form id="batchRequestForm">
+      <input type="text" id="requestName"
+        placeholder="Your Name" required>
+
+      <select id="requestClass" required>
+        <option value="">Select Class</option>
+        <option>Class 9</option>
+        <option>Class 10</option>
+        <option>Class 11</option>
+        <option>Class 12</option>
+        <option>Other</option>
+      </select>
+
+      <input type="text" id="requestBatch"
+        placeholder="Batch Name" required>
+
+      <textarea id="requestDetails"
+        placeholder="Tell us which batch you need..."
+        required></textarea>
+
+      <button type="submit" id="requestSubmit">
+        Send Request →
+      </button>
+    </form>
+
+    <p id="requestStatus"></p>
+  </div>
+</section>
 </main>
 </div>
 
