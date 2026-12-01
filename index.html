@@ -350,20 +350,15 @@ function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle(
   </div>
 </div>
 
-<script>
-(function() {
-  if (!sessionStorage.getItem("tgPopupClosed")) {
-    setTimeout(function() {
-      document.getElementById("tgPopup").style.display = "flex";
-    }, 1200);
-  }
-})();
+window.addEventListener("load", function() {
+  setTimeout(function() {
+    document.getElementById("tgPopup").style.display = "flex";
+  }, 1200);
+});
 
 function closeTgPopup() {
   document.getElementById("tgPopup").style.display = "none";
-  sessionStorage.setItem("tgPopupClosed", "yes");
 }
-</script>
  
 </body>
 </html>
