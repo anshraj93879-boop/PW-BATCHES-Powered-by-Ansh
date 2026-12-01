@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f7f5ee">
-<title>STUDY KARO</title>
+<title>GYAN SETU</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#f7f5ee;--green:#174c3b;--gold:#c69b50;--text:#1b3029;--muted:#718078}
@@ -77,7 +78,7 @@ footer p{color:#829087;font-size:11px;line-height:1.9}footer strong{color:var(--
 </head>
 <body>
 <header>
- <div class="brand"><div class="brand-icon">📚</div><h1>STUDY <span>KARO</span></h1></div>
+ <div class="brand"><div class="brand-icon">📚</div><h1>GYAN <span>SETU</span></h1></div>
  <div class="header-tag">✦ LEARNING HUB</div>
 </header>
 
@@ -85,7 +86,7 @@ footer p{color:#829087;font-size:11px;line-height:1.9}footer strong{color:var(--
 <main class="container">
  <section class="hero">
   <div class="hero-label">YOUR PERSONAL LEARNING SPACE</div>
-  <h2>Welcome to<br><span>STUDY KARO</span></h2>
+  <h2>Welcome to<br><span>GYAN SETU</span></h2>
   <p>Explore. Learn. Grow. Discover your favourite educational platforms and make every day count.</p>
   <div class="hero-bottom">✦ Designed for curious minds</div>
  </section>
@@ -129,47 +130,12 @@ footer p{color:#829087;font-size:11px;line-height:1.9}footer strong{color:var(--
    <div class="features"><span class="feature">📕 Textbooks</span><span class="feature">📚 Syllabus</span><span class="feature">📝 Resources</span></div><button class="app-open">Explore Platform →</button>
   </div>
  </section>
-
-<!-- BATCH REQUEST SECTION -->
-<section class="batch-request-section">
-  <div class="batch-request-card">
-    <h2>📩 Request a Batch</h2>
-    <p>Can't find your desired batch? Send us a request!</p>
-
-    <form id="batchRequestForm">
-      <input type="text" id="requestName"
-        placeholder="Your Name" required>
-
-      <select id="requestClass" required>
-        <option value="">Select Class</option>
-        <option>Class 9</option>
-        <option>Class 10</option>
-        <option>Class 11</option>
-        <option>Class 12</option>
-        <option>Other</option>
-      </select>
-
-      <input type="text" id="requestBatch"
-        placeholder="Batch Name" required>
-
-      <textarea id="requestDetails"
-        placeholder="Tell us which batch you need..."
-        required></textarea>
-
-      <button type="submit" id="requestSubmit">
-        Send Request →
-      </button>
-    </form>
-
-    <p id="requestStatus"></p>
-  </div>
-</section>
 </main>
 </div>
 
 <div class="page" id="pwPage">
 <main class="container">
- <button class="back-btn" onclick="goHome()">← Back to Study Karo</button>
+ <button class="back-btn" onclick="goHome()">← Back to Gyan Setu</button>
  <section class="pw-hero">
   <img src="pw-logo.png" class="pw-big-logo" alt="PW Logo">
   <h2>Physics Wallah</h2><p>Your dedicated PW learning space.</p>
@@ -192,7 +158,6 @@ footer p{color:#829087;font-size:11px;line-height:1.9}footer strong{color:var(--
   </div>
  </article>
 
- 
 <article class="project-card">
   <div class="project-banner">
     <img src="project46.jpg" alt="Project 46">
@@ -226,8 +191,8 @@ footer p{color:#829087;font-size:11px;line-height:1.9}footer strong{color:var(--
 
 <footer>
  <p>LEARN • EXPLORE • ACHIEVE</p>
- <p style="margin-top:8px">Designed by <strong>Gaurav</strong> ✦</p>
- <p>© 2026 STUDY KARO</p>
+ <p style="margin-top:8px">Designed by <strong>ANSH</strong> ✦</p>
+ <p>© 2026 GYAN SETU</p>
 </footer>
 
 <script>
@@ -266,206 +231,5 @@ function openProject(){
 }
 function toggleFavorite(btn,event){event.stopPropagation();btn.classList.toggle("active");btn.textContent=btn.classList.contains("active")?"♥":"♡"}
 </script>
- 
-<!-- STUDY KARO TELEGRAM POPUP -->
-<style>
-#tgPopup {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.65);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  z-index: 99999;
-  padding: 20px;
-}
-
-.tg-card {
-  width: 100%;
-  max-width: 340px;
-  background: linear-gradient(145deg,#ffffff,#eef3ff);
-  border-radius: 24px;
-  padding: 28px 22px;
-  text-align: center;
-  position: relative;
-  box-shadow: 0 15px 50px rgba(0,0,0,.25);
-  animation: tgShow .35s ease;
-}
-
-@keyframes tgShow {
-  from {opacity:0; transform:scale(.85)}
-  to {opacity:1; transform:scale(1)}
-}
-
-.tg-close {
-  position: absolute;
-  top: 12px;
-  right: 15px;
-  border: none;
-  background: #e8e8ee;
-  border-radius: 50%;
-  width: 30px;
-  height: 30px;
-  font-size: 20px;
-  cursor: pointer;
-}
-
-.tg-icon {
-  width: 68px;
-  height: 68px;
-  margin: 5px auto 15px;
-  background: #229ED9;
-  color: white;
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 34px;
-}
-
-.tg-card h2 {
-  color: #172b4d;
-  font-size: 23px;
-  margin: 8px 0;
-}
-
-.tg-card p {
-  color: #64748b;
-  font-size: 14px;
-  line-height: 1.6;
-  margin-bottom: 22px;
-}
-
-.tg-join {
-  display: block;
-  background: linear-gradient(100deg,#229ED9,#1675c1);
-  color: white;
-  padding: 15px;
-  border-radius: 14px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 16px;
-}
-
-.tg-later {
-  border: none;
-  background: transparent;
-  color: #64748b;
-  margin-top: 17px;
-  font-size: 13px;
-  cursor: pointer;
-}
- 
-.batch-request-section {
-  padding: 35px 15px;
-  max-width: 650px;
-  margin: 30px auto;
-}
-
-.batch-request-card {
-  background: linear-gradient(145deg, #171b2e, #252b45);
-  border: 1px solid #414967;
-  border-radius: 20px;
-  padding: 25px 20px;
-  text-align: center;
-  color: white;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
-}
-
-.batch-request-card h2 {
-  font-size: 24px;
-  margin-bottom: 10px;
-}
-
-.batch-request-card p {
-  color: #b9c3dc;
-  font-size: 14px;
-  margin-bottom: 20px;
-}
-
-#batchRequestForm {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-}
-
-#batchRequestForm input,
-#batchRequestForm select,
-#batchRequestForm textarea {
-  width: 100%;
-  padding: 14px;
-  border-radius: 11px;
-  border: 1px solid #424c6d;
-  background: #11172a;
-  color: white;
-  font-size: 15px;
-  outline: none;
-  box-sizing: border-box;
-}
-
-#batchRequestForm textarea {
-  min-height: 100px;
-  resize: vertical;
-}
-
-#batchRequestForm button {
-  padding: 14px;
-  border: none;
-  border-radius: 11px;
-  background: linear-gradient(90deg, #6c63ff, #a34dff);
-  color: white;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-#requestStatus {
-  margin-top: 15px;
-  font-weight: 600;
- }
-   
-</style>
-
-<div id="tgPopup">
-  <div class="tg-card">
-
-    <button class="tg-close" onclick="closeTgPopup()">×</button>
-
-    <div class="tg-icon">✈</div>
-
-    <h2>Join Study Karo!</h2>
-
-    <p>
-      Join our Telegram community for study materials,
-      important updates, notes and exam preparation.
-    </p>
-
-    <a class="tg-join"
-       href="https://t.me/studykrobindass"
-       target="_blank"
-       rel="noopener">
-       ✈ Join Telegram Channel
-    </a>
-
-    <button class="tg-later" onclick="closeTgPopup()">
-      Maybe Later
-    </button>
-
-  </div>
-</div>
-
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-  const popup = document.getElementById("tgPopup");
-
-  console.log("Telegram popup:", popup);
-
-  if (popup) {
-    popup.style.display = "flex";
-  }
-});
-
-function closeTgPopup() {
-  document.getElementById("tgPopup").style.display = "none";
-}
-</script>
+</body>
+</html>
